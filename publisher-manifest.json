@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "template_version": "7ffa5ebee0a6d05c86c7",
+  "page_size": 20,
+  "site_id": "65bf091f4da29df740f9095b",
+  "owner": "pwk8xwvp",
+  "repo": "page-1dd2ede7ae8af2b44d8379b7",
+  "title": "魔戒",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "1dd2ede7ae8af2b44d8379b7",
+      "a": "魔戒",
+      "b": "",
+      "entity": "魔戒",
+      "brand": "魔戒",
+      "separator": "",
+      "path": "index.html",
+      "hash": "3bf712467adbbe5eff099590009087f1fafce56a5c3d2a5d4f9e95304f6df0b3",
+      "content": {
+        "keyword1": "魔戒",
+        "keyword2": "",
+        "primary_entity": "魔戒",
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "魔戒VPN提供机场订阅与客户端下载，基础版、旗舰版和团队版套餐满足不同需求。",
+          "AI_DESCRIPTION": "魔戒VPN提供机场订阅与客户端下载，基础版、旗舰版和团队版套餐满足不同需求。"
+        },
+        "_brand_page": {
+          "version": 1,
+          "body": "\n\n\n    \n    \n    \n    \n    \n    \n    \n    \n    \n    \n    <style>\n        * {\n            box-sizing: border-box;\n        }\n        body {\n            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;\n            background: #fdf6e8;\n            color: #2c2c2c;\n            line-height: 1.6;\n            margin: 0;\n            padding: 0;\n        }\n        nav {\n            background: white;\n            padding: 1rem 0;\n            box-shadow: 0 2px 10px rgba(0,0,0,0.1);\n            position: sticky;\n            top: 0;\n            z-index: 10;\n        }\n        .nav-container {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 0 1rem;\n            display: flex;\n            align-items: center;\n            justify-content: space-between;\n        }\n        .logo {\n            font-size: 1.8rem;\n            font-weight: bold;\n            color: #e07a5f;\n        }\n        .nav-links {\n            display: flex;\n            gap: 2rem;\n        }\n        .nav-links a {\n            color: #2c2c2c;\n            text-decoration: none;\n            font-weight: 500;\n        }\n        .nav-links a:hover {\n            color: #e07a5f;\n        }\n        main {\n            max-width: 1200px;\n            margin: 0 auto;\n            padding: 2rem 1rem;\n        }\n        h1 {\n            font-size: 2.8rem;\n            text-align: center;\n            margin-bottom: 1rem;\n            color: #2c2c2c;\n        }\n        h2 {\n            font-size: 1.8rem;\n            margin: 2rem 0 1rem;\n            color: #2c2c2c;\n        }\n        .hero {\n            background: linear-gradient(135deg, #f8f1e3, #f4d9c8);\n            padding: 4rem 2rem;\n            text-align: center;\n            border-radius: 12px;\n            margin-bottom: 3rem;\n        }\n        .hero h2 {\n            font-size: 2.2rem;\n            margin-bottom: 1rem;\n        }\n        .hero p {\n            font-size: 1.2rem;\n            margin-bottom: 2rem;\n        }\n        .hero button {\n            background: #e07a5f;\n            color: white;\n            border: none;\n            padding: 1rem 2rem;\n            font-size: 1.1rem;\n            border-radius: 8px;\n            cursor: pointer;\n        }\n        .hero button:hover {\n            background: #d96b45;\n        }\n        section {\n            margin-bottom: 3rem;\n        }\n        .intro, .scenarios, .operation, .plans, .clients {\n            background: white;\n            padding: 2rem;\n            border-radius: 12px;\n            box-shadow: 0 4px 15px rgba(224, 122, 95, 0.1);\n        }\n        ul, ol {\n            padding-left: 1.5rem;\n        }\n        li {\n            margin-bottom: 0.8rem;\n        }\n        details {\n            background: white;\n            margin-bottom: 1rem;\n            border-radius: 8px;\n            overflow: hidden;\n            box-shadow: 0 2px 8px rgba(0,0,0,0.05);\n        }\n        summary {\n            padding: 1.2rem;\n            font-weight: 600;\n            cursor: pointer;\n            list-style: none;\n        }\n        summary::-webkit-details-marker {\n            display: none;\n        }\n        summary::before {\n            content: \"▶\";\n            margin-right: 0.5rem;\n            transition: transform 0.3s;\n        }\n        details[open] summary::before {\n            transform: rotate(90deg);\n        }\n        details summary {\n            background: #fdf6e8;\n        }\n        details p {\n            padding: 1.2rem;\n            border-top: 1px solid #eee;\n        }\n        @media (max-width: 768px) {\n            .nav-links {\n                display: none;\n            }\n            h1 {\n                font-size: 2rem;\n            }\n        }\n    </style>\n\n\n    <nav>\n        <div class=\"nav-container\">\n            <div class=\"logo\">魔戒</div>\n            <div class=\"nav-links\">\n                <a href=\"#intro\">简介</a>\n                <a href=\"#scenarios\">场景</a>\n                <a href=\"#operation\">指南</a>\n                <a href=\"#plans\">套餐</a>\n                <a href=\"#faq\">FAQ</a>\n            </div>\n        </div>\n    </nav>\n    <main>\n        <h1>魔戒 VPN</h1>\n        <section id=\"hero\" class=\"hero\">\n            <h2>魔戒VPN - 机场订阅与客户端下载</h2>\n            <p>提供稳定高速加速，解锁全球内容与服务</p>\n            \n        </section>\n        <section id=\"intro\" class=\"intro\">\n            <h2>品牌简介</h2>\n            <p>魔戒VPN是一款专注于全球网络加速的VPN平台，旨在为用户提供安全、快速且稳定的网络连接服务。</p>\n        </section>\n        <section id=\"scenarios\" class=\"intro\">\n            <h2>使用场景</h2>\n            <ul>\n                <li>日常上网冲浪与隐私保护</li>\n                <li>海外流媒体平台解锁观看</li>\n                <li>在线游戏加速与低延迟体验</li>\n                <li>远程办公与跨国协作</li>\n            </ul>\n        </section>\n        <section id=\"operation\" class=\"intro\">\n            <h2>操作说明</h2>\n            <ol>\n                <li>选择适合您的套餐</li>\n                <li>完成支付流程</li>\n                <li>通过官网下载客户端</li>\n                <li>安装并登录您的账号</li>\n                <li>连接节点享受加速服务</li>\n            </ol>\n        </section>\n        <section id=\"plans\">\n            <h2>套餐选择</h2>\n            {{PLANS_HTML}}\n        </section>\n        <section id=\"clients\">\n            <h2>客户端下载</h2>\n            {{CLIENTS_HTML}}\n        </section>\n        <section id=\"faq\">\n            <h2>常见问题</h2>\n            <details>\n                <summary>魔戒VPN适合哪些用户？</summary>\n                <p>适用于追求高速稳定连接的用户，无论个人还是团队使用。</p>\n            </details>\n            <details>\n                <summary>如何购买魔戒VPN套餐？</summary>\n                <p>通过官网选择套餐并完成在线支付即可。</p>\n            </details>\n            <details>\n                <summary>魔戒VPN支持哪些功能？</summary>\n                <p>提供多种流量等级、设备支持和节点优化服务。</p>\n            </details>\n            <details>\n                <summary>如何获取客户端？</summary>\n                <p>访问官网即可下载最新客户端。</p>\n            </details>\n            <details>\n                <summary>魔戒VPN的售后支持如何？</summary>\n                <p>提供优先工单和客户服务。</p>\n            </details>\n        </section>\n    </main>\n\n",
+          "hash": "86f4a806133ac4c31ab79394eaf5adb88963a74ca417f483f654edbd44b7edf9",
+          "seo": {
+            "title": "魔戒VPN | 机场订阅与客户端下载 | 全球高速VPN加速",
+            "keywords": "魔戒VPN,魔戒机场,VPN加速器,机场订阅,客户端下载",
+            "description": "魔戒VPN提供机场订阅与客户端下载，基础版、旗舰版和团队版套餐满足不同需求。"
+          },
+          "provider": "grok"
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "lnxswrv.cn",
+    "host": "web.lnxswrv.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804"
+  },
+  "friendlinks": [
+    {
+      "host": "lnxswrv.cn",
+      "url": "https://lnxswrv.cn/",
+      "label": "奶瓶(Nerwo)",
+      "apex": "lnxswrv.cn",
+      "kind": null,
+      "identity": "hhhgjpduk/page-c30cf6a7b285380cc55a45fd"
+    },
+    {
+      "host": "999ew.cn",
+      "url": "https://999ew.cn/",
+      "label": "魔戒",
+      "apex": "999ew.cn",
+      "kind": null,
+      "identity": "vxspeg9bv/page-0b84603d0eb599eaf789f1cd"
+    },
+    {
+      "host": "bggdjp.cn",
+      "url": "https://bggdjp.cn/",
+      "label": "魔戒",
+      "apex": "bggdjp.cn",
+      "kind": null,
+      "identity": "pwk8xwvp/page-6c4e6880f26af3a8a6cfcca5"
+    }
+  ],
+  "file_hashes": {
+    "index.html": "417441a8edd160b79ba4f8573c1997a9282c217899ddaf49e21fbb4e9c8d712c",
+    "sitemap.xml": "9059cb3964d5f9ac36217c08937ddba9100cbd967dece4408e2d89f4a5f72b1c",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "fd2e6e23f9a878f687f10c2de038fc3f86b49ee9dbb2c2609a7e57ec224ef437",
+    "robots.txt": "4401d063386ca2a77e3b89a1f1e7c898851a7a383b224b1c8ca0866330844a1b",
+    "04ce98a0f690ef9198fd2a336456dee3.txt": "02ecf3ffd494cb65324630e060065f2c83b56be24f5135ac1da232a0821e5e56"
+  },
+  "revision": "77a38b96051df9a34218948fe11397ba4c734bb277c82997acc9608313e013f6"
+}
